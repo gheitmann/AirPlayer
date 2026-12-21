@@ -8,7 +8,7 @@ receiver by Mike Chapman / Sieds Tilstra).
 | Item | Value |
 |---|---|
 | Version | 0.5.0.999 (port package) |
-| Package | `AirPlayer-0.5.0.999-MP139.mpe1`, 4,110,663 bytes, 11 entries |
+| Package | `AirPlayer-0.5.0.999-MP139.mpe1`, 2,047,062 bytes, 11 entries |
 | Platform | AnyCPU assemblies, MediaPortal 1.39 x86 and x64 |
 | Client test | x64 and x86: package installs, `AirPlayer.dll` loads and starts, MediaPortal log 0 errors; `data/log/AirPlay.log` reports `AirPlay Server: Stopping due to missing Bonjour` because Apple Bonjour is not installed on the test machine |
 | Extension GUID | original package GUID retained |
